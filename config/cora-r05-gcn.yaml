@@ -1,0 +1,15 @@
+dataset: "cora"
+reduction_rate: 0.5
+transductive: 1
+norm_feat: 1
+std_feat: 0
+meank: 20
+select_mode: "random"
+nlayers_adjust: 1
+es_adjust: 3
+use_test: 1
+force_train_expert: 1
+lr_eval: 0.01
+wd_eval: 5e-6
+dropout_eval: 0.5
+adjuster: 0

@@ -1,0 +1,22 @@
+dataset: "ogbn-products"
+reduction_rate: 0.003113
+transductive: 1
+norm_feat: 0
+std_feat: 0
+force_train_expert: 1
+nlayers_prop: 1
+meank: 5
+use_test: 1
+pseudo_source: "pred"
+select_mode: "correct"
+eval_interval: 10
+
+dropout_eval: 0
+dropout_input_eval: 0.75
+hidden_eval: 512
+nlayers_prop_eval: 3
+lr_eval: 0.003
+wd_eval: 0.001
+bn_eval: 0
+
+adjuster: 0

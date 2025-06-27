@@ -1,0 +1,34 @@
+dataset: "flickr"
+reduction_rate: 0.01
+transductive: 0
+norm_feat: 0
+std_feat: 0
+nlayers_prop: 2
+meank: 100
+pseudo_source: "pred"
+select_mode: "correct"
+eval_interval: 50
+force_train_expert: 1
+use_test: 1
+
+dropout_eval: 0.5
+dropout_input_eval: 0
+hidden_eval: 256
+nlayers_prop_eval: 2
+lr_eval: 0.01
+wd_eval: 5e-5
+bn_eval: 0
+
+adjuster: 1
+bs_adjust: 100000
+hidden_adjust: 256
+nlayers_adjust: 2
+epochs_adjust: 1000
+lr_adjust: 0.003
+wd_adjust: 0
+n_neg_adjust: 20
+bn_adjust: 1
+dropout_adjust: 0.1
+dropout_input_adjust: 0.7
+inout_ln_adjust: 1
+residual_ratio_adjust: 0.1

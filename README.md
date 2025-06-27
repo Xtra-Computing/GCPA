@@ -1,3 +1,19 @@
+## Requirements
+
+- python
+- torch
+- dgl
+- ogb
+- numpy
+- scikit-learn
+- wandb
+
+## Run all experiments
+
+```bash
+./run.sh
+```
+
 ## Cite
 
 If you use GCPA in a scientific publication, we would appreciate citations to the following paper:

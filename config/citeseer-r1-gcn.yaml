@@ -1,0 +1,15 @@
+dataset: "citeseer"
+reduction_rate: 1
+transductive: 1
+norm_feat: 1
+std_feat: 0
+meank: 50
+select_mode: "random"
+nlayers_adjust: 1
+es_adjust: 3
+use_test: 1
+force_train_expert: 1
+hidden_adjust: 256
+lr_eval: 0.2
+residual_ratio_adjust: 0.3
+adjuster: 0

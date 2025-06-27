@@ -1,0 +1,27 @@
+dataset: "ogbn-arxiv"
+reduction_rate: 0.005
+transductive: 1
+norm_feat: 0
+std_feat: 1
+force_train_expert: 1
+nlayers_prop: 2
+meank: 10
+use_test: 0
+pseudo_source: "pred"
+select_mode: "correct"
+eval_interval: 10
+
+dropout_eval: 0.25
+dropout_input_eval: 0.75
+hidden_eval: 512
+nlayers_prop_eval: 3
+lr_eval: 0.003
+wd_eval: 0.0005
+bn_eval: 0
+
+adjuster: 1
+bs_adjust: 10000
+hidden_adjust: 512
+epochs_adjust: 5000
+lr_adjust: 0.003
+n_neg_adjust: 10
